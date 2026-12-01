@@ -1,1 +1,1 @@
-
+Experimento voltado para utilizar os solvers, FDE e varFDTD do lumerical em guias retos e curvos. Bem como utilizar diferentes tipos de curvas como a Bézier e Euler, analisando as perdas e a propagação dos modos TE e TM.
